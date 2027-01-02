@@ -5,7 +5,7 @@ I am a backend developer and student focusing on lowlevel programming, reverse e
 -  **Current Focus:** Building code injection tools, bypassing constraints, and optimizing custom Luau environments.
 -  **Learning:** Advanced reverse engineering, binary analysis, Windows internals, and kernel-level concepts.
 
--  **Contact Me:** setrenv@proton.me], shscrap.dll on [Discord](https://discord.com)
+-  **Contact Me:** setrenv@proton.me, shscrap.dll on [Discord](https://discord.com)
 
 ---
 
