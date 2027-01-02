@@ -11,12 +11,13 @@ I am a backend developer and student focusing on lowlevel programming, reverse e
 
 ###  Tech Stack & Technical Expertise
 
-| Category | Technologies |
+| Category | My Knowledge |
 | :--- | :--- |
-| **Low-Level & Memory** | `C++` (Memory Scanning, Address Hooking, Process Injection) |
-| **Scripting Environments** | `Lua` `Luau` (Roblox Environment, VM Modifications, Global Environments) |
-| **Backend & Automation** | `C#` (.NET) `Python` (Automation Scripts, Secure REST APIs) |
-| **Tools & Software** | `Git` `Visual Studio` `x64dbg` `Cheat Engine` `IDA Pro` |
+| **Low-Level & Memory** | `C++`, `Rust`, `C` (Memory Scanning, Address Hooking, Process Injection) |
+| **Scripting Environments** | `Lua`, `Luau` (Roblox Environment, VM Modifications, Global Environments) |
+| **Backend & Automation** | `C#` (.NET), `Go`, `Python` (Automation Scripts, Secure REST APIs, Concurrent Services) |
+| **Web & Data** | `TypeScript`, `SQL` (Dashboards, Tool UIs, Relational Databases) |
+| **Tools & Software** | `Git`, `Visual Studio`, `x64dbg`, `Cheat Engine`, `IDA Pro` |
 
 ---
 
