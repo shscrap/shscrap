@@ -1,6 +1,6 @@
 # Hi there, I'm Kreutz.
 ###  About Me
-I am a backend developer and student focusing on lowlevel programming, reverse engineering, and memory manipulation. I specialize in the Roblox development ecosystem, creating execution tools, manipulating process memory, and optimizing custom Luau environments.
+I am a backend developer and student focusing on low-level programming, reverse engineering, and memory manipulation. I specialize in the Roblox development ecosystem, creating execution tools, manipulating process memory, and optimizing custom Luau environments.
 
 -  **Current Focus:** Building code injection tools, bypassing constraints, and optimizing custom Luau environments.
 -  **Learning:** Advanced reverse engineering, binary analysis, Windows internals, and kernel-level concepts.
